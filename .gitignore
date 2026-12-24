@@ -1,2 +1,10 @@
 __pycache__/
+*.py[cod]
+*$py.class
 .env
+.env.local
+venv/
+.venv/
+.pytest_cache/
+*.db
+.DS_Store
